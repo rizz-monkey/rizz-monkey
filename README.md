@@ -64,7 +64,6 @@
 | ★ **basalt** | Hungarian web UI locale | [#2827](https://github.com/jesdga95/basalt/pull/2827) |
 | ★ **TwitchDropsMiner** | Missing Hungarian translations | [#1239](https://github.com/DevilXD/TwitchDropsMiner/pull/1239) |
 | ★ **Miniflux** | Full Hungarian (hu_HU) translation | [#4823](https://github.com/miniflux/v2/pull/4823) |
-
 | ★ **Supersonic** | Complete Hungarian translation | [#1081](https://github.com/supersonic-app/supersonic/pull/1081) |
 
 </details>
