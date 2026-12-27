@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-9merged3review.svg" alt="RizzMonkey - Skynet core online, 9 merged, 3 in review" width="100%">
+  <img src="assets/hero-9merged3review.svg?v=24" alt="RizzMonkey - Skynet core online, 9 merged, 3 in review" width="100%">
 </p>
 
 <p align="center">
@@ -28,8 +28,8 @@
 
 | Project | What it is |
 | --- | --- |
-| ★ **[Tank Tower Defense](https://github.com/robot2006/tank-tower-defense)** | Offline card tower-defense game, 23 hand-built 3D units, single HTML file |
-| ★ **[3D Models](https://github.com/robot2006/3d-models)** | 23 self-contained single-file HTML 3D models |
+| ★ **[Tank Tower Defense](https://github.com/robot2006/tank-tower-defense)** | Offline card tower-defense game, 24 hand-built 3D units, single HTML file |
+| ★ **[3D Models](https://github.com/robot2006/3d-models)** | 24 self-contained single-file HTML 3D models |
 | ★ **[BassPlayer](https://github.com/robot2006/BassPlayer)** | Offline Android music player in Kotlin, **v1.6.3** - EQ, sub-bass, live sub-frequency meter |
 | ★ **[RustCut](https://github.com/robot2006/RustCut)** | Native Windows media toolkit in Rust - convert, cut, extract audio, subtitles with FFmpeg |
 | ★ **[Sync Pro](https://github.com/robot2006/Sync-Pro-Rust)** | Native Windows file compare, mirror sync and duplicate finder in Rust |
