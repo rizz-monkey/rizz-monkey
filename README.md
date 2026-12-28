@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-9merged3review.svg?v=31-10merged3review" alt="RizzMonkey - Skynet core online, 10 merged, 3 in review" width="100%">
+  <img src="assets/hero-9merged3review.svg?v=31-10merged4review" alt="RizzMonkey - Skynet core online, 10 merged, 4 in review" width="100%">
 </p>
 
 <p align="center">
@@ -48,7 +48,7 @@
 > checked in context, against the consuming code, placeholders and
 > official terminology.
 
-### **10 merged · 3 in review**
+### **10 merged · 4 in review**
 
 <details>
 <summary><strong>★ Merged contributions (10)</strong></summary>
@@ -69,10 +69,11 @@
 </details>
 
 <details>
-<summary><strong>◎ In review (3)</strong></summary>
+<summary><strong>◎ In review (4)</strong></summary>
 
 | Project | Contribution | PR |
 | --- | --- | --- |
+| **Ghostfolio** | Complete Hungarian localization (991 units) | [#8722](https://github.com/ghostfolio/ghostfolio/pull/8722) |
 | **MarkText** | Full Hungarian localization | [#6319](https://github.com/marktext/marktext/pull/6319) |
 | **VERT** | Full Hungarian translation | [#294](https://github.com/VERT-sh/VERT/pull/294) |
 | **Dashy** | Complete Hungarian translation (260 missing keys) | [#2510](https://github.com/lissy93/dashy/pull/2510) |
