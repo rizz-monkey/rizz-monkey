@@ -28,8 +28,8 @@
 
 | Project | What it is |
 | --- | --- |
-| ★ **[Tank Tower Defense](https://github.com/robot2006/tank-tower-defense)** | Offline card tower-defense game, 31 hand-built 3D units, single HTML file |
-| ★ **[3D Models](https://github.com/robot2006/3d-models)** | 31 self-contained single-file HTML 3D models |
+| ★ **[Flakturm Tank Defense](https://github.com/robot2006/tank-tower-defense)** | Magyar nyelvű offline toronyvédelmi kártyajáték, 31 kézzel épített 3D egység, egyetlen HTML fájl |
+| ★ **[3D-Models](https://github.com/robot2006/3D-Models)** | 31 önálló, egyfájlos HTML 3D modell |
 | ★ **[BassPlayer](https://github.com/robot2006/BassPlayer)** | Offline Android music player in Kotlin, **v1.6.3** - EQ, sub-bass, live sub-frequency meter |
 | ★ **[RustCut](https://github.com/robot2006/RustCut)** | Native Windows media toolkit in Rust - convert, cut, extract audio, subtitles with FFmpeg |
 | ★ **[Sync Pro](https://github.com/robot2006/Sync-Pro-Rust)** | Native Windows file compare, mirror sync and duplicate finder in Rust |
