@@ -4,7 +4,8 @@
 
 <p align="center">
   <strong>Hungarian developer · open-source contributor · AI in every form</strong><br>
-  Local models on my own hardware. Offline-first software. Serious low end.
+  Local models on my own hardware. Offline-first software. Serious low end.<br>
+  I often use AI while programming, but I always review the code personally before it ships.
 </p>
 
 <p align="center">
@@ -28,13 +29,13 @@
 
 | Project | What it is |
 | --- | --- |
-| ★ **[Flakturm Tank Defense](https://github.com/robot2006/tank-tower-defense)** | Magyar nyelvű offline toronyvédelmi kártyajáték, 31 kézzel épített 3D egység, egyetlen HTML fájl |
-| ★ **[3D-Models](https://github.com/robot2006/3D-Models)** | 31 önálló, egyfájlos HTML 3D modell |
-| ★ **[BassPlayer](https://github.com/robot2006/BassPlayer)** | Offline Android music player in Kotlin, **v1.6.3** - EQ, sub-bass, live sub-frequency meter |
-| ★ **[RustCut](https://github.com/robot2006/RustCut)** | Native Windows media toolkit in Rust - convert, cut, extract audio, subtitles with FFmpeg |
-| ★ **[Sync Pro](https://github.com/robot2006/Sync-Pro-Rust)** | Native Windows file compare, mirror sync and duplicate finder in Rust |
-| ★ **[Photoform](https://github.com/robot2006/Photoform)** | Rearranges every pixel of one image to resemble another - [live demo](https://robot2006.github.io/Photoform/) |
-| ★ **[1-kb-calculator](https://github.com/robot2006/1-kb-calculator)** | A calculator in FASM assembly in about one kilobyte |
+| ★ **[Flakturm Tank Defense](https://github.com/rizz-monkey/tank-tower-defense)** | Magyar nyelvű offline toronyvédelmi kártyajáték, 31 kézzel épített 3D egység, egyetlen HTML fájl |
+| ★ **[3D-Models](https://github.com/rizz-monkey/3D-Models)** | 31 önálló, egyfájlos HTML 3D modell |
+| ★ **[BassPlayer](https://github.com/rizz-monkey/BassPlayer)** | Offline Android music player in Kotlin, **v1.6.3** - EQ, sub-bass, live sub-frequency meter |
+| ★ **[RustCut](https://github.com/rizz-monkey/RustCut)** | Native Windows media toolkit in Rust - convert, cut, extract audio, subtitles with FFmpeg |
+| ★ **[Sync Pro](https://github.com/rizz-monkey/Sync-Pro-Rust)** | Native Windows file compare, mirror sync and duplicate finder in Rust |
+| ★ **[Photoform](https://github.com/rizz-monkey/Photoform)** | Rearranges every pixel of one image to resemble another - [live demo](https://rizz-monkey.github.io/Photoform/) |
+| ★ **[1-kb-calculator](https://github.com/rizz-monkey/1-kb-calculator)** | A calculator in FASM assembly in about one kilobyte |
 
 ## ⚙ Tech
 
