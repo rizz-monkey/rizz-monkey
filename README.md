@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-11merged3review.svg?v=31-11merged3review" alt="RizzMonkey - Skynet core online, 11 merged, 3 in review" width="100%">
+  <img src="assets/hero-11merged4review.svg?v=31-11merged4review" alt="RizzMonkey - Skynet core online, 11 merged, 4 in review" width="100%">
 </p>
 
 <p align="center">
@@ -49,7 +49,7 @@
 > checked in context, against the consuming code, placeholders and
 > official terminology.
 
-### **11 merged · 3 in review**
+### **11 merged · 4 in review**
 
 <details>
 <summary><strong>★ Merged contributions (11)</strong></summary>
@@ -71,10 +71,11 @@
 </details>
 
 <details>
-<summary><strong>◎ In review (3)</strong></summary>
+<summary><strong>◎ In review (4)</strong></summary>
 
 | Project | Contribution | PR |
 | --- | --- | --- |
+| **Scalar** | Hungarian (hu) locale for API Reference and API Client | [#11695](https://github.com/scalar/scalar/pull/11695) |
 | **DashBeam** | Security fix: update zbus to 5.19.1 (RUSTSEC-2026-0724) | [#412](https://github.com/tonyantony300/dashbeam/pull/412) |
 | **MarkText** | Full Hungarian localization | [#6319](https://github.com/marktext/marktext/pull/6319) |
 | **VERT** | Full Hungarian translation | [#294](https://github.com/VERT-sh/VERT/pull/294) |
